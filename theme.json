@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "900px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "ink", "name": "Ink", "color": "#202020" },
+        { "slug": "paper", "name": "Paper", "color": "#ffffff" },
+        { "slug": "soft", "name": "Soft", "color": "#f2f2ef" },
+        { "slug": "muted", "name": "Muted", "color": "#686868" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "vw", "%"]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "fontFamily": "\"EB Garamond\", Garamond, Georgia, serif", "name": "EB Garamond", "slug": "garamond" },
+        { "fontFamily": "\"Josefin Sans\", Arial, sans-serif", "name": "Josefin Sans", "slug": "josefin-sans" }
+      ]
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "var:preset|font-family|josefin-sans"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|garamond"
+        }
+      }
+    }
+  }
+}
+
